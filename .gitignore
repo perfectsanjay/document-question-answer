@@ -4,3 +4,4 @@ node_modules
 server/data
 server/.model-cache
 *.log
+*.tsbuildinfo
